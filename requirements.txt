@@ -3,4 +3,3 @@ networkx
 plotly
 pandas
 scipy
-matplotlib
